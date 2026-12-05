@@ -6,8 +6,7 @@
 <h1 align="center">I'm <span style="color:#2dd4bf">NGUYEN DUC MANH</span> </h1>
 
 <p align="center">
-  <em>👷 Vững kỹ thuật • Chuẩn quản lý • Dẫn đầu công trình 👷</em><br>
-  <em>⚒️ "Nền móng của mọi thành công là quản lý vững chắc." ⚒️</em>
+  <em>
 </p>
  
 <p align="center">
